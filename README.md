@@ -37,10 +37,6 @@ A fun and interactive command-line implementation of the classic Rock Paper Scis
 - Python 3.6 or higher
 - No external dependencies required
 
-## 📜 License
-
-This project is licensed under the MIT License.
-
 ---
 
 <div align="center">
